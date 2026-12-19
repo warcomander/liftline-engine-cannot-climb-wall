@@ -39,7 +39,7 @@ const caps: DossierCaps = {
 };
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('LIFTLINE (12 sorties, 48 rings, Cliff Strip 14): dossier written to', out);
+  console.log('LIFTLINE (12 sorties, 48 rings, 18 villages, Cliff Strip 14): dossier written to', out);
 } catch (err) {
   if (err instanceof DossierError) console.error('dossier refused:', err.message);
   throw err;
