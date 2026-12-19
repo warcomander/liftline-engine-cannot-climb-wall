@@ -7,6 +7,7 @@
 // Your 40-horsepower engine cannot climb the Kestrel Wall: surf ridge lift,
 // dodge the lee rotor, land mail on Cliff Strip 14 before dark.
 // 12 sorties, 48 rings, 18 villages, 26 thermals, 18 refits, 24 feats.
+// Altitude is earned from ridge lift and thermals, never bought with throttle.
 // The first screenshot by name is the cover: sortie 7/12 in rotor sink, the
 // YOUR CALL panel pricing dump / hug / dive beside the ring and the strip,
 // seven lit round gauges and a circular minimap over the fjord.
